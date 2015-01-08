@@ -1,3 +1,14 @@
+Bugs will have many different qualities that can make them unique or act differently, this should hopefully cause different convergences of evolution. The following is a list of all bug qualities.
+
+- [Health]
+- [Hunger]
+- [Size]
+- [Age]
+- [Color]
+- [Gender]
+- [Offspring]
+- [Sanity]
+
 ## Bug Health
 All bugs will have a health value and will be created with full health. There are a number of defining factors that will affect how a bugs health value changes. If a bug reaches zero health it dies and becomes a red food source.
 
