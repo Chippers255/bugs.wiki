@@ -1,7 +1,7 @@
 Bugs will have many different qualities that can make them unique or act differently, this should hopefully cause different convergences of evolution. The following is a list of all bug qualities.
 
-- [Health]
-- [Hunger]
+- [Health](https://github.com/Chippers255/bugs/wiki/Bug-Qualities#bug-health)
+- [Hunger](https://github.com/Chippers255/bugs/wiki/Bug-Qualities#bug-hunger)
 - [Size]
 - [Age]
 - [Color]
@@ -27,3 +27,18 @@ All bugs will have a health value and will be created with full health. There ar
 - N/A as of 2015-01-08
 
 ## Bug Hunger
+All bugs will have a hunger value and will be created with full hunger. There are a number of different factors that will affect how a bugs hunger value changes. If a bug reaches zero hunger then they will begin losing health.
+
+- Bugs are born with 100% hunger.
+- Bugs will lose hunger when walking.
+- Bugs will lose more hunger when running.
+- Bugs will lose less hunger when no moving.
+- Hunger is restored when a bug eats food.
+- Two kinds of food red and green.
+
+### Estimated Hunger Values
+- Bugs will start with 100 hunger points.
+- Bugs will lose 1 hunger point per time tick when walking.
+- Bugs will lose 2 hunger points per time tick when running.
+- Bugs will lose 0.5 hunger points per time tick when not moving.
+- Bugs will gain 100 hunger eating correct food and 50 hunger when eating wrong food.
