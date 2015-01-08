@@ -5,11 +5,11 @@ To create a populations of bugs that feed, fight, mate, and interact with one an
 The following is an ordered list of all goals for the Bugs project. When completed please mark the line with completion date.
 
 1. Define all desired bug qualities and actions.
-   a. [Bug Qualities](http://github.com/)
-   b. [Bug Actions](http://github.com/)
+   - [Bug Qualities](http://github.com/)
+   - [Bug Actions](http://github.com/)
 2. Design and implement classes for all required objects.
-   a. [Bug Class](http://github.com/)
-   b. [Brain Class](http://github.com/)
-   c. [World Class](http://github.com/)
-   d. 
+   - [Bug Class](http://github.com/)
+   - [Brain Class](http://github.com/)
+   - [World Class](http://github.com/)
+   - 
 3. Implement
