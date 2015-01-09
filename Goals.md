@@ -12,6 +12,8 @@ The following is an ordered list of all goals for the Bugs project. When complet
    - [Bug Fitness Functions](http://github.com/)
 4. Implement bug movement.
    - [Bug Movement](http://github.com/)
+5. Implement bug perception and obstacle avoidance.
+   - [Bug Perception](http://github.com/)
 5. Implement bug communication.
    - [Bug Communication](http://github.com/)
 6. Implement ability for bugs to attack one another.
