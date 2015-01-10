@@ -3,6 +3,7 @@ The following is an ordered list of all goals for the Bugs project. When complet
 1. Define all desired bug qualities and actions.
    - [Bug Qualities](https://github.com/Chippers255/bugs/wiki/Bug-Qualities)
    - [Bug Actions](https://github.com/Chippers255/bugs/wiki/Bug-Actions)
+   - Completed 2015-01-10
 2. Design and implement classes for all required objects.
    - [Bug Class](https://github.com/Chippers255/bugs/wiki/Bug-Class)
    - [Brain Class](https://github.com/Chippers255/bugs/wiki/Brain-Class)
