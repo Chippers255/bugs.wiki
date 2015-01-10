@@ -1,12 +1,13 @@
 The following is an ordered list of all goals for the Bugs project. When completed please mark the line with completion date.
 
 1. Define all desired bug qualities and actions.
-   - [Bug Qualities](http://github.com/)
-   - [Bug Actions](http://github.com/)
+   - [Bug Qualities](https://github.com/Chippers255/bugs/wiki/Bug-Qualities)
+   - [Bug Actions](https://github.com/Chippers255/bugs/wiki/Bug-Actions)
 2. Design and implement classes for all required objects.
-   - [Bug Class](http://github.com/)
-   - [Brain Class](http://github.com/)
-   - [World Class](http://github.com/)
+   - [Bug Class](https://github.com/Chippers255/bugs/wiki/Bug-Class)
+   - [Brain Class](https://github.com/Chippers255/bugs/wiki/Brain-Class)
+   - [Food Class](https://github.com/Chippers255/bugs/wiki/Food-Class)
+   - [World Class](https://github.com/Chippers255/bugs/wiki/World-Class)
 3. Design and implement Bug selection for reproduction.
    - [Bug Selection Methods](http://github.com/)
    - [Bug Fitness Functions](http://github.com/)
